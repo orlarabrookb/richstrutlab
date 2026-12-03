@@ -28,20 +28,37 @@ void is_even() {
     (void)even;
 }
 
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int verdant_haven();
-extern "C" void amber_grove();
-extern "C" void verdant_quartz();
-extern "C" void cobalt_summit();
-extern "C" void noble_harbor();
+extern "C" void quiet_bridge();
+extern "C" void bright_harbor();
+extern "C" void serene_meadow();
+extern "C" void quiet_hollow();
 
 int main() {
     square_value();
     is_palindrome();
     sum_squares();
     is_even();
-    amber_grove();
-    verdant_quartz();
-    cobalt_summit();
-    noble_harbor();
+    count_spaces();
+    product_range();
+    quiet_bridge();
+    bright_harbor();
+    serene_meadow();
+    quiet_hollow();
     return verdant_haven();
 }
